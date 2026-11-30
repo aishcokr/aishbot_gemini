@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-11-29 01:52:16",
+  "last_updated": "2026-11-30 02:26:04",
   "items": [
     {
       "name": "KOSPI",
-      "price": 4915.68,
-      "change": 204.47,
-      "percent": 4.34
+      "price": 5073.53,
+      "change": 157.85,
+      "percent": 3.21
     },
     {
       "name": "S&P 500",
@@ -21,9 +21,9 @@
     },
     {
       "name": "금(Gold)",
-      "price": 3639.6,
-      "change": 103.8,
-      "percent": 2.94
+      "price": 3693.2,
+      "change": 53.6,
+      "percent": 1.47
     }
   ]
 }
