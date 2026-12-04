@@ -1,6 +1,11 @@
 {
-  "last_updated": "2026-12-03 20:51:51",
+  "last_updated": "2026-12-04 09:24:56",
   "items": [
+    {
+      "title": "[서울] 2027년 1차 소상공인 민간아이돌봄서비스 이용 가구 모집 공고",
+      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128264",
+      "period": "2026-12-01 ~ 2026-12-15"
+    },
     {
       "title": "[서울] 관악구 2026년 스마트기기 지원사업 신청접수 연장 공고",
       "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128253",
@@ -45,11 +50,6 @@
       "title": "[경기] 화성시 2027년 유기농업자재 지원사업 신청 공고",
       "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128169",
       "period": "2026-11-26 ~ 2026-12-31"
-    },
-    {
-      "title": "[서울] 송파구 2026년 중소기업 융자지원 계획 공고",
-      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128149",
-      "period": "예산 소진시까지"
     }
   ]
 }
