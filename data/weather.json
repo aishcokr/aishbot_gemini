@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-08 06:58:51",
-  "temp": 8,
-  "description": "약한 비",
+  "last_updated": "2026-12-09 05:19:17",
+  "temp": 7,
+  "description": "가벼운 이슬비",
   "outfit": "비 오는 날엔 방수 재킷이나 레인코트를 챙기세요. 어두운 색 하의와 방수 신발로 마무리하면 실용적입니다. 접이식 우산도 잊지 마세요.",
   "image": "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=800&q=60&auto=format",
   "link": "https://www.musinsa.com/search/snap?keyword=레인코트",
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "region": "서울",
-  "temp_min": 6,
-  "temp_max": 8,
-  "rain": "9.1mm 예상",
+  "temp_min": 5,
+  "temp_max": 7,
+  "rain": "0.8mm 예상",
   "dust": "좋음 (7㎍/㎥)"
 }

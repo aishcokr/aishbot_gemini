@@ -1,6 +1,21 @@
 {
-  "last_updated": "2026-12-09 03:05:40",
+  "last_updated": "2026-12-09 05:19:22",
   "items": [
+    {
+      "title": "[경기] 안성시 2026년 수출 관련 인증 비용 지원 사업 모집 공고",
+      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128318",
+      "period": "2026-12-08 ~ 2026-12-11"
+    },
+    {
+      "title": "[서울] 2026년 판로지원 참여기업 상표권ㆍ유통계약 법률상담 지원사업 참여기업 모집 공고",
+      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128315",
+      "period": "2026-12-08 ~ 2026-12-15"
+    },
+    {
+      "title": "[경기] 부천시 2027년 제28회 국제금형 및 관련산업전 (INTERMOLD KOREA 2027) 참가기업 모집 공고",
+      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128312",
+      "period": "2026-12-08 ~ 2027-01-06"
+    },
     {
       "title": "[서울] 강동구 2027년 명일전통시장 청년점포(2ㆍ3호점) 운영자 모집 공고",
       "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128293",
@@ -35,21 +50,6 @@
       "title": "[경기] 양평군 2026년 중소기업 온라인 플랫폼 마케팅 지원사업 매력양평몰 입점 기업 모집 공고",
       "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128227",
       "period": "예산 소진시까지"
-    },
-    {
-      "title": "[서울] 2027년 볼로냐 코스모프로프 전시회(CPBO 2027) 서울시 공동관 참가기업 모집 공고",
-      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128219",
-      "period": "2026-12-03 ~ 2026-12-15"
-    },
-    {
-      "title": "[경기] 안산시 2027년 수산자원보호 직접직불제 사업 공고",
-      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128217",
-      "period": "2026-11-30 ~ 2026-12-11"
-    },
-    {
-      "title": "2027년 서울영커리언스 인턴십 참여기업 (사업장ㆍ단체) 모집 수정 공고",
-      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128214",
-      "period": "2026-11-30 ~ 2026-12-18"
     }
   ]
 }
