@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 23:43:14",
+  "last_updated": "2026-12-21 00:11:30",
   "items": [
     {
       "name": "KOSPI",
@@ -21,9 +21,9 @@
     },
     {
       "name": "금(Gold)",
-      "price": 3677.9,
-      "change": -56.7,
-      "percent": -1.52
+      "price": 3686.7,
+      "change": 8.8,
+      "percent": 0.24
     }
   ]
 }
