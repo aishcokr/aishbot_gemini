@@ -1,29 +1,29 @@
 {
-  "last_updated": "2026-12-21 00:11:30",
+  "last_updated": "2026-12-22 02:32:44",
   "items": [
     {
       "name": "KOSPI",
-      "price": 5150.48,
-      "change": -3.18,
-      "percent": -0.06
+      "price": 5204.84,
+      "change": -85.5,
+      "percent": -1.62
     },
     {
       "name": "S&P 500",
-      "price": 7301.33,
-      "change": 104.73,
-      "percent": 1.46
+      "price": 7349.16,
+      "change": 47.83,
+      "percent": 0.66
     },
     {
       "name": "반도체(SOX)",
-      "price": 10194.41,
-      "change": 14.38,
-      "percent": 0.14
+      "price": 10125.62,
+      "change": -68.79,
+      "percent": -0.67
     },
     {
       "name": "금(Gold)",
-      "price": 3686.7,
-      "change": 8.8,
-      "percent": 0.24
+      "price": 3633.0,
+      "change": -44.9,
+      "percent": -1.22
     }
   ]
 }
