@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-25 01:04:46",
+  "last_updated": "2026-12-26 00:54:14",
   "items": [
     {
       "name": "KOSPI",
-      "price": NaN,
-      "change": NaN,
-      "percent": NaN
+      "price": 5246.43,
+      "change": 22.99,
+      "percent": 0.44
     },
     {
       "name": "S&P 500",
