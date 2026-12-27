@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-26 00:54:12",
-  "temp": -8,
-  "description": "맑음",
-  "outfit": "최고 기온이 -8°C의 추운 날씨입니다. 패딩, 두꺼운 코트, 목도리, 장갑을 챙기세요. 방한 부츠로 체온을 지켜 주세요.",
+  "last_updated": "2026-12-27 00:22:16",
+  "temp": -1,
+  "description": "눈",
+  "outfit": "최고 -1°C의 눈 오는 날씨입니다. 패딩, 방한 부츠, 머플러를 챙기세요. 미끄럼을 대비해 밑창이 튼튼한 신발을 추천합니다.",
   "image": "https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=800&q=60&auto=format",
   "link": "https://www.musinsa.com/search/snap?keyword=겨울+패딩",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "region": "서울",
-  "temp_min": -14,
-  "temp_max": -8,
-  "rain": "없음",
-  "dust": "좋음 (7㎍/㎥)"
+  "temp_min": -12,
+  "temp_max": -1,
+  "rain": "0.8mm 예상",
+  "dust": "좋음 (20㎍/㎥)"
 }
