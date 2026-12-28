@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-27 00:22:16",
-  "temp": -1,
+  "last_updated": "2026-12-28 00:34:15",
+  "temp": 3,
   "description": "눈",
-  "outfit": "최고 -1°C의 눈 오는 날씨입니다. 패딩, 방한 부츠, 머플러를 챙기세요. 미끄럼을 대비해 밑창이 튼튼한 신발을 추천합니다.",
+  "outfit": "최고 3°C의 눈 오는 날씨입니다. 패딩, 방한 부츠, 머플러를 챙기세요. 미끄럼을 대비해 밑창이 튼튼한 신발을 추천합니다.",
   "image": "https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=800&q=60&auto=format",
   "link": "https://www.musinsa.com/search/snap?keyword=겨울+패딩",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "region": "서울",
-  "temp_min": -12,
-  "temp_max": -1,
-  "rain": "0.8mm 예상",
-  "dust": "좋음 (20㎍/㎥)"
+  "temp_min": -2,
+  "temp_max": 3,
+  "rain": "1.0mm 예상",
+  "dust": "보통 (49㎍/㎥)"
 }
