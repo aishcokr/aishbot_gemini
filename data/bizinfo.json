@@ -1,6 +1,11 @@
 {
-  "last_updated": "2026-12-31 04:28:47",
+  "last_updated": "2026-12-31 13:42:18",
   "items": [
+    {
+      "title": "[서울] 관악구 2027년 상반기 중소기업육성기금 융자지원 계획 공고",
+      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128632",
+      "period": "예산 소진시까지"
+    },
     {
       "title": "[경기] 2027년 서울리빙디자인페어 참가업체 모집 재공고",
       "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128587",
@@ -45,11 +50,6 @@
       "title": "[경기] 용인시 2027년 네덜란드 암스테르담 프라이빗 라벨 전시회(PLMA 2027) 용인특례시 단체관 참가기업 모집 공고",
       "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128510",
       "period": "2026-12-22 ~ 2027-01-13"
-    },
-    {
-      "title": "[서울] 2027년 1차 서울어워드 우수제품 모집 공고",
-      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128472",
-      "period": "2026-12-21 ~ 2027-01-15"
     }
   ]
 }
